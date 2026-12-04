@@ -1,8 +1,12 @@
-plugins { id 'com.android.application' }
+
+plugins {
+    id 'com.android.application' version '8.6.1'
+}
 
 android {
     namespace 'com.visiondz.gamebooster'
     compileSdk 35
+
     defaultConfig {
         applicationId 'com.visiondz.gamebooster'
         minSdk 23
